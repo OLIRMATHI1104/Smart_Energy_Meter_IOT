@@ -101,6 +101,12 @@ The implemented system demonstrates:
 - Remote monitoring through the Blynk IoT dashboard.
 - Improved accessibility to electricity consumption information.
 
+  <img width="540" height="641" alt="WhatsApp Image 2024-12-22 at 22 51 19_71fd4674" src="https://github.com/user-attachments/assets/90bd034c-27dc-4b1e-8975-9bf20fe71706" />
+
+  <img width="1464" height="901" alt="iot(1)" src="https://github.com/user-attachments/assets/a73691da-274a-4271-850e-a42d253fefed" />
+
+
+
 ## 🌍 Applications
 
 - Residential electricity monitoring.
